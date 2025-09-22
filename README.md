@@ -5,7 +5,7 @@ Conditional Reciprocity and Behavioral Synchronization in US-China Trade Wars
 
 Oualid EL OUARDI 
 
-Submission status: “Submitted to RIPE, September 2025.”
+Submission status: “Submitted to RIO, September 2025.”
 
 Description of the replication package : 
 
@@ -160,4 +160,5 @@ For questions, speaking invitations, or advisory inquiries:
 This replication package is shared for academic transparency and reproducibility.  
 If citing this repository, please use:  
 **Oualid EL OUARDI (2025). Strategic Learning between Adversarial Leaders in Bilateral Economic Conflict. Replication package available at:**  
+
 [https://github.com/globalpolicysignals/Bilateral_StrategicLearning_USChina](https://github.com/globalpolicysignals/Bilateral_StrategicLearning_USChina)
