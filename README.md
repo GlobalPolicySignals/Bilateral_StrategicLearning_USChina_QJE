@@ -22,7 +22,7 @@ Contact: oualid.elouardi@globalpolicysignals.com
 *Evidence from the Trump–Xi Natural Experiment*  
 *Conditional Reciprocity and Behavioral Synchronization in US–China Trade Wars*  
 **Working Paper 2025-v1, September**  
-Submitted to the *Review of International Political Economy (RIPE)*
+Submitted to the *Review of International Organizations (RIO)*
 
 ---
 
@@ -34,7 +34,7 @@ This repository contains the full replication package for the above working pape
 
 ## Repository Structure
 
-Bilateral_StrategicLearning_USChina_RIPE 
+Bilateral_StrategicLearning_USChina_RIO 
 │ README.md 
 │ READ.Me.docx
 │
